@@ -1,0 +1,74 @@
+{
+    "users": [
+        {
+            "username": "kavya",
+            "password": "f14f286ca435d1fa3b9d8041e8f06aa0af7ab28ea8edcd7e11fd485a100b632b",
+            "name": "kavyasri",
+            "phone": "3456798765",
+            "id": "223344u7"
+        },
+        {
+            "username": "umma",
+            "password": "f14f286ca435d1fa3b9d8041e8f06aa0af7ab28ea8edcd7e11fd485a100b632b",
+            "name": "umma kumar",
+            "phone": "8985958111",
+            "id": "24252627q7"
+        },
+        {
+            "username": "sathvika",
+            "password": "a3183fe83b6dbe55c52a887991e29f1f2f016d018bbe600e762e4e3835b8ac26",
+            "name": "sathvikapohar",
+            "phone": "8985958111",
+            "id": "24252627q7"
+        }
+    ],
+    "votes": {
+        "Rohit": 1
+    },
+    "candidates": {
+        "CSE": [
+            "Akhil",
+            "Sneha",
+            "Rahul"
+        ],
+        "ECE": [
+            "Kiran",
+            "Divya",
+            "Manoj"
+        ],
+        "CSE-AIML": [
+            "Anjali",
+            "Rohit",
+            "Teja"
+        ],
+        "CSE-DS": [
+            "Varun",
+            "Meghana",
+            "Sai"
+        ]
+    },
+    "candidate_photos": {},
+    "voted_users": [
+        "sathvika"
+    ],
+    "admins": [
+        {
+            "username": "admin",
+            "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+        },
+        {
+            "username": "king",
+            "password": "8fc2d39cfee4ddfb4f7455effa3f5f3bfcfe29e7d2479b02c79aeab4cbd33cd5"
+        },
+        {
+            "username": "ammulu",
+            "password": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225"
+        },
+        {
+            "username": "hoyala",
+            "password": "f14f286ca435d1fa3b9d8041e8f06aa0af7ab28ea8edcd7e11fd485a100b632b"
+        }
+    ],
+    "election_active": true,
+    "deadline": ""
+}
